@@ -1,5 +1,4 @@
-User-agent: LinkedInBot
+User-agent: *
 Allow: /
 
-User-agent: *
-Disallow: /
+Sitemap: https://rachelhong-marketing.github.io/sitemap.xml
